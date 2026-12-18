@@ -1,0 +1,2071 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Premium Thrifty Store Arunachal | Handpicked Thrift &amp; Streetwear</title>
+  <meta name="description" content="Handpicked Thrift • We Chase Brand, With Quality. Branded vintage &amp; streetwear 1-of-1 drops from Pasighat, Arunachal Pradesh. India-wide shipping." />
+  <link id="favicon" rel="icon" type="image/svg+xml" href="" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-base: #0b0c0c;
+      --bg-surface: #131514;
+      --bg-card: #181b19;
+      --bg-elevated: #212522;
+      --ink-primary: #f5f1e8;
+      --ink-secondary: #b5b0a4;
+      --ink-muted: #7a766d;
+      --gold: #e2b14c;
+      --gold-soft: rgba(226, 177, 76, 0.14);
+      --green: #22a868;
+      --green-soft: rgba(34, 168, 104, 0.14);
+      --red: #e05a5a;
+      --border: rgba(245, 241, 232, 0.11);
+      --border-strong: rgba(245, 241, 232, 0.22);
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --shadow-lg: 0 22px 48px rgba(0, 0, 0, 0.5);
+      --ease: 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg-base);
+      color: var(--ink-primary);
+      font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      background:
+        radial-gradient(circle at 86% 6%, rgba(34, 168, 104, 0.08), transparent 34%),
+        radial-gradient(circle at 12% 20%, rgba(226, 177, 76, 0.07), transparent 30%),
+        var(--bg-base);
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button,
+    select,
+    input {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    button {
+      border: none;
+      background: none;
+      cursor: pointer;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 18px;
+    }
+
+    .display {
+      font-family: "Syne", sans-serif;
+    }
+
+    .mono {
+      font-family: "JetBrains Mono", monospace;
+    }
+
+    /* Top Policy Strip */
+    .top-strip {
+      background: linear-gradient(90deg, #122018 0%, #1b251d 50%, #122018 100%);
+      border-bottom: 1px solid rgba(226, 177, 76, 0.28);
+      padding: 9px 14px;
+      text-align: center;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink-primary);
+    }
+
+    .top-strip span {
+      color: var(--gold);
+    }
+
+    /* Sticky Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 45;
+      background: rgba(11, 12, 12, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand-logo {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      overflow: hidden;
+      background: #fff;
+      flex-shrink: 0;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.55);
+    }
+
+    .brand-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .brand-meta {
+      min-width: 0;
+    }
+
+    .brand-name {
+      font-family: "Syne", sans-serif;
+      font-size: 0.96rem;
+      font-weight: 800;
+      line-height: 1.12;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-sub {
+      font-size: 0.74rem;
+      color: var(--gold);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    .desktop-nav {
+      display: none;
+      align-items: center;
+      gap: 24px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--ink-secondary);
+    }
+
+    .desktop-nav a:hover {
+      color: var(--ink-primary);
+    }
+
+    .header-cta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 0 20px;
+      border-radius: 999px;
+      font-size: 0.89rem;
+      font-weight: 700;
+      white-space: nowrap;
+      transition: transform var(--ease), background var(--ease), border-color var(--ease), box-shadow var(--ease);
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: var(--ink-primary);
+      color: #0b0c0c;
+    }
+
+    .btn-primary:hover {
+      background: var(--gold);
+      transform: translateY(-1px);
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      color: #11120f;
+      box-shadow: 0 8px 24px rgba(226, 177, 76, 0.2);
+    }
+
+    .btn-gold:hover {
+      background: #ecc065;
+      transform: translateY(-1px);
+    }
+
+    .btn-whatsapp {
+      background: var(--green);
+      color: #06140c;
+      box-shadow: 0 8px 24px rgba(34, 168, 104, 0.2);
+    }
+
+    .btn-whatsapp:hover {
+      background: #2bc279;
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--border-strong);
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--ink-primary);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--gold);
+      background: rgba(226, 177, 76, 0.08);
+    }
+
+    .btn-sm {
+      min-height: 38px;
+      padding: 0 14px;
+      font-size: 0.8rem;
+    }
+
+    /* 1. Hero Section */
+    .hero {
+      padding: 32px 0 28px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      border: 1px solid rgba(226, 177, 76, 0.35);
+      color: var(--gold);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 0 0 rgba(34, 168, 104, 0.7);
+      animation: pulse 1.8s infinite;
+    }
+
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(34, 168, 104, 0.7); }
+      70% { box-shadow: 0 0 0 8px rgba(34, 168, 104, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(34, 168, 104, 0); }
+    }
+
+    .hero h1 {
+      font-family: "Syne", sans-serif;
+      font-size: clamp(2.1rem, 6.2vw, 3.7rem);
+      line-height: 1.02;
+      letter-spacing: -0.025em;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 .highlight {
+      color: var(--gold);
+    }
+
+    .hero-tagline {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--ink-primary);
+      margin-bottom: 10px;
+    }
+
+    .hero-copy {
+      color: var(--ink-secondary);
+      font-size: 0.97rem;
+      max-width: 560px;
+      margin-bottom: 24px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+
+    .stat-num {
+      font-family: "Syne", sans-serif;
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--ink-primary);
+    }
+
+    .stat-label {
+      font-size: 0.75rem;
+      color: var(--ink-secondary);
+    }
+
+    /* Hero Brand Showcase Card */
+    .hero-showcase {
+      background:
+        radial-gradient(circle at top center, rgba(34, 168, 104, 0.16), transparent 55%),
+        var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 24px 20px;
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 18px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .showcase-logo-wrap {
+      width: 170px;
+      height: 170px;
+      border-radius: 50%;
+      overflow: hidden;
+      background: #fff;
+      box-shadow: 0 16px 38px rgba(0, 0, 0, 0.65);
+    }
+
+    .showcase-logo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .showcase-pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .mini-badge {
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      color: var(--ink-primary);
+    }
+
+    .mini-badge.gold {
+      background: var(--gold-soft);
+      border-color: rgba(226, 177, 76, 0.35);
+      color: var(--gold);
+    }
+
+    .mini-badge.green {
+      background: var(--green-soft);
+      border-color: rgba(34, 168, 104, 0.4);
+      color: #6ee6aa;
+    }
+
+    /* Sections */
+    .section {
+      padding: 40px 0;
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .kicker {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 5px;
+    }
+
+    .section-title {
+      font-family: "Syne", sans-serif;
+      font-size: clamp(1.5rem, 4vw, 2.2rem);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+    }
+
+    /* 2. Category Strip & Controls */
+    .catalog-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .filter-strip {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      scrollbar-width: none;
+    }
+
+    .filter-strip::-webkit-scrollbar {
+      display: none;
+    }
+
+    .filter-pill {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      color: var(--ink-secondary);
+      font-size: 0.85rem;
+      font-weight: 700;
+      transition: all var(--ease);
+    }
+
+    .filter-pill:hover {
+      border-color: var(--border-strong);
+      color: var(--ink-primary);
+    }
+
+    .filter-pill.active {
+      background: var(--ink-primary);
+      color: #0b0c0c;
+      border-color: var(--ink-primary);
+    }
+
+    .pill-count {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.72rem;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .filter-pill.active .pill-count {
+      background: rgba(11, 12, 12, 0.14);
+    }
+
+    .sort-search-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .search-box {
+      flex: 1 1 220px;
+      max-width: 340px;
+      position: relative;
+    }
+
+    .search-box input {
+      width: 100%;
+      min-height: 42px;
+      padding: 0 14px 0 38px;
+      border-radius: 999px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      font-size: 0.86rem;
+      outline: none;
+      transition: border-color var(--ease);
+    }
+
+    .search-box input:focus {
+      border-color: var(--gold);
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--ink-muted);
+      font-size: 0.88rem;
+      pointer-events: none;
+    }
+
+    .sort-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.84rem;
+      color: var(--ink-secondary);
+    }
+
+    .sort-select {
+      min-height: 42px;
+      padding: 0 14px;
+      border-radius: 999px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      font-size: 0.85rem;
+      font-weight: 600;
+      outline: none;
+      cursor: pointer;
+    }
+
+    .sort-select:focus {
+      border-color: var(--gold);
+    }
+
+    /* 3. Thrift Catalog Grid */
+    .product-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .product-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform var(--ease), border-color var(--ease), box-shadow var(--ease);
+    }
+
+    .product-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(226, 177, 76, 0.45);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .product-card.is-sold {
+      opacity: 0.78;
+    }
+
+    .card-media {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      background: #101211;
+      overflow: hidden;
+      display: block;
+      text-align: left;
+    }
+
+    .card-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.45s ease;
+    }
+
+    .product-card:hover .card-media img {
+      transform: scale(1.04);
+    }
+
+    .card-top-badges {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      right: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 0.71rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      background: rgba(11, 12, 12, 0.86);
+    }
+
+    .status-badge.available {
+      border: 1px solid rgba(34, 168, 104, 0.55);
+      color: #69eba9;
+    }
+
+    .status-badge.sold {
+      border: 1px solid rgba(224, 90, 90, 0.55);
+      color: #ff9c9c;
+    }
+
+    .drop-tag {
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: rgba(226, 177, 76, 0.94);
+      color: #11120f;
+      font-size: 0.69rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .quick-view-chip {
+      position: absolute;
+      bottom: 12px;
+      right: 12px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: rgba(11, 12, 12, 0.82);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: var(--ink-primary);
+      font-size: 0.74rem;
+      font-weight: 700;
+      backdrop-filter: blur(8px);
+    }
+
+    .card-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 9px;
+    }
+
+    .card-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.75rem;
+    }
+
+    .brand-tag {
+      color: var(--gold);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .size-pill {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+    }
+
+    .card-title {
+      font-family: "Syne", sans-serif;
+      font-size: 1.12rem;
+      line-height: 1.2;
+    }
+
+    .card-note {
+      font-size: 0.86rem;
+      color: var(--ink-secondary);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .card-price-bar {
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .price-inr {
+      font-family: "Syne", sans-serif;
+      font-size: 1.4rem;
+      font-weight: 800;
+    }
+
+    .condition-note {
+      font-size: 0.74rem;
+      color: #7ee3af;
+      font-weight: 600;
+    }
+
+    .card-actions {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    /* 4. Shipping & Payment Policy Banner + FAQ */
+    .policy-banner {
+      background: linear-gradient(135deg, #171b18 0%, #132119 100%);
+      border: 1px solid rgba(226, 177, 76, 0.35);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      margin-bottom: 20px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .policy-pill-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .policy-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+    }
+
+    .policy-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      background: var(--gold-soft);
+      border: 1px solid rgba(226, 177, 76, 0.3);
+      margin-bottom: 12px;
+    }
+
+    .policy-card h3 {
+      font-family: "Syne", sans-serif;
+      font-size: 1.04rem;
+      margin-bottom: 6px;
+    }
+
+    .policy-card p {
+      font-size: 0.89rem;
+      color: var(--ink-secondary);
+    }
+
+    .faq-stack {
+      margin-top: 20px;
+      display: grid;
+      gap: 10px;
+    }
+
+    .faq-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .faq-btn {
+      width: 100%;
+      padding: 16px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      text-align: left;
+      font-size: 0.94rem;
+      font-weight: 700;
+    }
+
+    .faq-plus {
+      color: var(--gold);
+      font-size: 1.15rem;
+      transition: transform var(--ease);
+    }
+
+    .faq-item[data-open="true"] .faq-plus {
+      transform: rotate(45deg);
+    }
+
+    .faq-body {
+      display: none;
+      padding: 0 18px 16px;
+      font-size: 0.88rem;
+      color: var(--ink-secondary);
+    }
+
+    .faq-item[data-open="true"] .faq-body {
+      display: block;
+    }
+
+    /* 5. Drop Alerts & Community Section */
+    .community-card {
+      background:
+        radial-gradient(circle at top right, rgba(34, 168, 104, 0.2), transparent 46%),
+        radial-gradient(circle at bottom left, rgba(226, 177, 76, 0.16), transparent 46%),
+        var(--bg-card);
+      border: 1px solid rgba(226, 177, 76, 0.35);
+      border-radius: var(--radius-lg);
+      padding: 28px 22px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+      align-items: center;
+    }
+
+    .community-head {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 12px;
+    }
+
+    .community-logo {
+      width: 82px;
+      height: 82px;
+      border-radius: 50%;
+      overflow: hidden;
+      background: #fff;
+      flex-shrink: 0;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.55);
+    }
+
+    .community-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .community-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* 6. Footer */
+    .site-footer {
+      margin-top: 28px;
+      background: #070807;
+      border-top: 1px solid var(--border);
+      padding: 40px 0 26px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 26px;
+      margin-bottom: 26px;
+    }
+
+    .footer-title {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .footer-links {
+      display: grid;
+      gap: 8px;
+      font-size: 0.89rem;
+      color: var(--ink-secondary);
+    }
+
+    .footer-links a:hover {
+      color: var(--ink-primary);
+    }
+
+    .footer-bottom {
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.79rem;
+      color: var(--ink-muted);
+    }
+
+    /* Quick View Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(5, 7, 6, 0.84);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      width: 100%;
+      max-width: 860px;
+      max-height: 92vh;
+      overflow-y: auto;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      position: relative;
+      box-shadow: 0 28px 64px rgba(0, 0, 0, 0.75);
+      animation: popIn 0.2s ease-out;
+    }
+
+    @keyframes popIn {
+      from { opacity: 0; transform: translateY(14px) scale(0.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      z-index: 5;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: rgba(11, 12, 12, 0.86);
+      border: 1px solid var(--border-strong);
+      color: var(--ink-primary);
+      font-size: 1.2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-close:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    .modal-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    .modal-img-wrap {
+      background: #0d0f0e;
+      aspect-ratio: 4 / 5;
+      max-height: 440px;
+      overflow: hidden;
+    }
+
+    .modal-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .modal-info {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .spec-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .spec-cell {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+    }
+
+    .spec-k {
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted);
+      margin-bottom: 2px;
+    }
+
+    .spec-v {
+      font-size: 0.86rem;
+      font-weight: 700;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(18px);
+      background: var(--ink-primary);
+      color: #0b0c0c;
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 10px 18px;
+      border-radius: 999px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s ease;
+      z-index: 140;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Responsive */
+    @media (min-width: 640px) {
+      .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .policy-pill-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 900px) {
+      .desktop-nav {
+        display: flex;
+      }
+
+      .hero {
+        padding: 52px 0 42px;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: 42px;
+      }
+
+      .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .policy-banner {
+        grid-template-columns: 1.4fr auto;
+        align-items: center;
+      }
+
+      .policy-pill-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .community-card {
+        grid-template-columns: 1.25fr auto;
+        padding: 36px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1.4fr 1fr 1fr;
+      }
+
+      .modal-grid {
+        grid-template-columns: 1fr 1.05fr;
+      }
+
+      .modal-img-wrap {
+        aspect-ratio: auto;
+        max-height: none;
+        height: 100%;
+      }
+
+      .modal-info {
+        padding: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Policy Announcement Bar -->
+  <div class="top-strip">
+    INDIA-WIDE SHIPPING 🇮🇳 • <span>PREPAID ONLY (UPI / CARDS / NET BANKING)</span> • COD EXCLUSIVELY AT PASIGHAT
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <div class="brand-logo">
+          <img class="store-logo-img" alt="Premium Thrifty Store Arunachal Logo" />
+        </div>
+        <div class="brand-meta">
+          <div class="brand-name">Premium Thrifty Store Arunachal</div>
+          <div class="brand-sub">@thrift_store_arunachal7 • Pasighat</div>
+        </div>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#drops">Latest Drops</a>
+        <a href="#policies">Shipping &amp; COD</a>
+        <a href="#community">Drop Alerts</a>
+      </nav>
+
+      <div class="header-cta">
+        <a href="#drops" class="btn btn-gold btn-sm">Shop Drops</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">
+            <span class="live-dot"></span>
+            1-of-1 Thrift Drops • Pasighat to Pan-India
+          </div>
+
+          <h1>
+            HANDPICKED <span class="highlight">BRANDED THRIFT.</span><br />
+            BUILT FOR THE STREETS.
+          </h1>
+
+          <p class="hero-tagline">
+            Handpicked Thrift • We Chase Brand, With Quality
+          </p>
+
+          <p class="hero-copy">
+            Curated vintage varsity bombers, racing jackets, heavyweight hoodies, patterned shirts, and retro trackwear. Every piece is individually sourced, quality-checked, and strictly 1-of-1.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#drops" class="btn btn-gold">
+              Shop Latest Drops ↓
+            </a>
+            <a
+              href="https://chat.whatsapp.com/G3SSlKvi9rW9Mz7kmvh4Gt"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp"
+            >
+              Join WhatsApp Community
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div>
+              <div class="stat-num">1-of-1</div>
+              <div class="stat-label">No restocks once claimed</div>
+            </div>
+            <div>
+              <div class="stat-num">India-Wide</div>
+              <div class="stat-label">Prepaid tracked shipping</div>
+            </div>
+            <div>
+              <div class="stat-num">Pasighat</div>
+              <div class="stat-label">Exclusive COD hub</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Official Brand Emblem Card -->
+        <div class="hero-showcase">
+          <div class="showcase-logo-wrap">
+            <img class="store-logo-img" alt="Premium & Thrift Store Arunachal Official Emblem" />
+          </div>
+          <div>
+            <h2 class="display" style="font-size: 1.25rem; margin-bottom: 4px;">
+              Premium Thrifty Store Arunachal
+            </h2>
+            <p style="font-size: 0.86rem; color: var(--ink-secondary);">
+              Vintage &amp; Streetwear Rack • Pasighat, Arunachal Pradesh
+            </p>
+          </div>
+          <div class="showcase-pill-row">
+            <span class="mini-badge green">● Drop Live</span>
+            <span class="mini-badge gold">Prepaid Pan-India</span>
+            <span class="mini-badge">COD in Pasighat</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 & 3. Category Highlight Strip + Thrift Catalog Grid -->
+    <section id="drops" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="kicker">Shop By Rack</div>
+            <h2 class="section-title">Latest Thrift Drops</h2>
+          </div>
+          <span class="mono" id="resultSummary" style="font-size: 0.8rem; color: var(--ink-secondary);">
+            Showing 8 items
+          </span>
+        </div>
+
+        <div class="catalog-controls">
+          <!-- Filter Pills -->
+          <div class="filter-strip" role="tablist" aria-label="Category filters">
+            <button type="button" class="filter-pill active" data-category="All Drops" aria-pressed="true">
+              All Drops <span class="pill-count" id="cnt-all">0</span>
+            </button>
+            <button type="button" class="filter-pill" data-category="Hoodies" aria-pressed="false">
+              Hoodies <span class="pill-count" id="cnt-hoodies">0</span>
+            </button>
+            <button type="button" class="filter-pill" data-category="Bombers & Jackets" aria-pressed="false">
+              Bombers &amp; Jackets <span class="pill-count" id="cnt-bombers">0</span>
+            </button>
+            <button type="button" class="filter-pill" data-category="Track & Streetwear" aria-pressed="false">
+              Track &amp; Streetwear <span class="pill-count" id="cnt-track">0</span>
+            </button>
+            <button type="button" class="filter-pill" data-category="Available Now" aria-pressed="false">
+              Available Now <span class="pill-count" id="cnt-available">0</span>
+            </button>
+          </div>
+
+          <!-- Search + Price Sort -->
+          <div class="sort-search-row">
+            <div class="search-box">
+              <span class="search-icon">⌕</span>
+              <input
+                type="search"
+                id="searchInput"
+                placeholder="Search brand, hoodie, bomber, size..."
+                aria-label="Search thrift items"
+              />
+            </div>
+
+            <div class="sort-wrap">
+              <label for="sortSelect">Sort:</label>
+              <select id="sortSelect" class="sort-select">
+                <option value="featured">Featured Drops</option>
+                <option value="price-asc">Price: Low to High (₹)</option>
+                <option value="price-desc">Price: High to Low (₹)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <!-- 4. Shipping & Payment Info Banner / FAQ Section -->
+    <section id="policies" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="kicker">Clear Store Rules</div>
+            <h2 class="section-title">Shipping, Payment &amp; Pasighat COD</h2>
+          </div>
+        </div>
+
+        <div class="policy-banner">
+          <div>
+            <div class="kicker" style="margin-bottom: 4px;">🇮🇳 India-Wide Dispatch Policy</div>
+            <h3 class="display" style="font-size: 1.32rem; margin-bottom: 6px;">
+              Prepaid Only Across India • COD Exclusively in Pasighat
+            </h3>
+            <p style="font-size: 0.9rem; color: var(--ink-secondary); max-width: 680px;">
+              We ship curated 1-of-1 drops from Pasighat to every serviceable pincode in India. Standard pan-India orders are <strong>Prepaid Only</strong> via all major digital payment platforms (UPI, Cards, Net Banking). Local shoppers in <strong>Pasighat</strong> can avail Cash on Delivery (COD).
+            </p>
+          </div>
+          <div>
+            <a href="#drops" class="btn btn-outline">Browse Available Pieces</a>
+          </div>
+        </div>
+
+        <div class="policy-pill-grid">
+          <article class="policy-card">
+            <div class="policy-icon">📦</div>
+            <h3>India-Wide Shipping</h3>
+            <p>
+              Tracked courier dispatch within 24–48 hours of payment confirmation. Delivery typically takes 3–7 business days depending on your city.
+            </p>
+          </article>
+
+          <article class="policy-card">
+            <div class="policy-icon">💳</div>
+            <h3>Prepaid Only (All Digital Platforms)</h3>
+            <p>
+              Standard orders across India are confirmed via <strong>UPI (GPay, PhonePe, Paytm), Debit/Credit Cards, or Net Banking</strong>. No COD outside Pasighat.
+            </p>
+          </article>
+
+          <article class="policy-card">
+            <div class="policy-icon">📍</div>
+            <h3>Cash on Delivery: Pasighat Only</h3>
+            <p>
+              Ordering within <strong>Pasighat, Arunachal Pradesh</strong>? Choose exclusive <strong>COD</strong> or local pickup when confirming your piece on WhatsApp.
+            </p>
+          </article>
+        </div>
+
+        <div class="faq-stack">
+          <div class="faq-item" data-open="true">
+            <button type="button" class="faq-btn" aria-expanded="true">
+              <span>How do I claim a 1-of-1 piece fast before it sells out?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-body">
+              Tap <strong>"Claim / Order via WhatsApp"</strong> on any available card. Your message automatically includes the item name, size, and INR price so we can lock your reservation immediately on a first-come, first-served basis.
+            </div>
+          </div>
+
+          <div class="faq-item" data-open="false">
+            <button type="button" class="faq-btn" aria-expanded="false">
+              <span>Why is COD available only in Pasighat?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-body">
+              Because every thrift garment is a single 1-of-1 unit, pan-India Prepaid confirmation prevents uncollected returns and keeps shipping affordable for genuine buyers nationwide.
+            </div>
+          </div>
+
+          <div class="faq-item" data-open="false">
+            <button type="button" class="faq-btn" aria-expanded="false">
+              <span>What condition are the garments in?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-body">
+              True to our motto—<em>"We Chase Brand, With Quality"</em>—every jacket, hoodie, sweatshirt, and shirt is hand-inspected, washed/steamed, and graded transparently with measurements before listing.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Drop Alerts & Community Section -->
+    <section id="community" class="section">
+      <div class="container">
+        <div class="community-card">
+          <div>
+            <div class="community-head">
+              <div class="community-logo">
+                <img class="store-logo-img" alt="Premium Thrifty Store Arunachal Logo" />
+              </div>
+              <div>
+                <div class="kicker" style="margin-bottom: 2px;">Early Drop Access &amp; Flash Steals</div>
+                <h2 class="section-title" style="font-size: 1.55rem;">Join the Drop Alerts Community</h2>
+              </div>
+            </div>
+            <p style="font-size: 0.94rem; color: var(--ink-secondary); max-width: 560px;">
+              Get first dibs on fresh thrift racks, flash price drops, and restock announcements on WhatsApp before pieces hit Instagram Reels &amp; Stories.
+            </p>
+          </div>
+
+          <div class="community-btns">
+            <a
+              href="https://chat.whatsapp.com/G3SSlKvi9rW9Mz7kmvh4Gt"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp"
+            >
+              Join WhatsApp Group →
+            </a>
+            <a
+              href="https://instagram.com/thrift_store_arunachal7"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+            >
+              Instagram @thrift_store_arunachal7
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand" style="margin-bottom: 12px;">
+            <div class="brand-logo" style="width: 46px; height: 46px;">
+              <img class="store-logo-img" alt="Premium Thrifty Store Arunachal Logo" />
+            </div>
+            <div class="brand-meta">
+              <div class="brand-name">Premium Thrifty Store Arunachal</div>
+              <div class="brand-sub">Based in Pasighat, Arunachal Pradesh</div>
+            </div>
+          </div>
+          <p style="font-size: 0.87rem; color: var(--ink-secondary); max-width: 390px;">
+            Handpicked Thrift • We Chase Brand, With Quality. Curated branded vintage &amp; streetwear shipped across India.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-title">Policy Summary</div>
+          <div class="footer-links">
+            <a href="#policies">India-Wide Tracked Shipping</a>
+            <a href="#policies">Prepaid Only (UPI / Cards / Net Banking)</a>
+            <a href="#policies">COD Exclusively in Pasighat</a>
+            <a href="#drops">1-of-1 Curated Drops</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-title">Community &amp; Socials</div>
+          <div class="footer-links">
+            <a href="https://instagram.com/thrift_store_arunachal7" target="_blank" rel="noopener noreferrer">
+              Instagram: @thrift_store_arunachal7
+            </a>
+            <a href="https://chat.whatsapp.com/G3SSlKvi9rW9Mz7kmvh4Gt" target="_blank" rel="noopener noreferrer">
+              WhatsApp Drop Alerts Group
+            </a>
+            <a href="#drops">Shop Available Pieces</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Premium Thrifty Store Arunachal • Pasighat, Arunachal Pradesh</span>
+        <span>Prepaid Pan-India • COD Only at Pasighat</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Quick-View Modal -->
+  <div class="modal-backdrop" id="quickViewModal" role="dialog" aria-modal="true" aria-labelledby="qvTitle">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="qvCloseBtn" aria-label="Close quick view">✕</button>
+      <div class="modal-grid" id="qvBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">Order text copied!</div>
+
+  <script>
+    /* =========================================================================
+       STORE CONFIGURATION (Replace whatsappNumber with your 10-digit number)
+       ========================================================================= */
+    const STORE_CONFIG = {
+      name: "Premium Thrifty Store Arunachal",
+      handle: "@thrift_store_arunachal7",
+      whatsappNumber: "91XXXXXXXXXX", // e.g. "919862000000"
+      whatsappGroup: "https://chat.whatsapp.com/G3SSlKvi9rW9Mz7kmvh4Gt"
+    };
+
+    /* =========================================================================
+       OFFICIAL STORE LOGO SVG (Instant high-res emblem + auto-upgrades if logo.png exists)
+       ========================================================================= */
+    const STORE_LOGO_SVG = `
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+        <defs>
+          <linearGradient id="igRing" x1="15%" y1="88%" x2="85%" y2="12%">
+            <stop offset="0%" stop-color="#f9ce34"/>
+            <stop offset="32%" stop-color="#f77737"/>
+            <stop offset="68%" stop-color="#ee2a7b"/>
+            <stop offset="100%" stop-color="#b5179e"/>
+          </linearGradient>
+          <radialGradient id="sunGrad" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#fff0a6"/>
+            <stop offset="65%" stop-color="#e4b448"/>
+            <stop offset="100%" stop-color="#b98122"/>
+          </radialGradient>
+          <linearGradient id="goldBanner" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#e6ba5e"/>
+            <stop offset="50%" stop-color="#d29f3e"/>
+            <stop offset="100%" stop-color="#b48027"/>
+          </linearGradient>
+          <path id="topArc" d="M 66,200 A 134,134 0 1,1 334,200" />
+          <path id="botArc" d="M 59,212 A 142,142 0 0,0 341,212" />
+          <clipPath id="artClip"><circle cx="200" cy="200" r="113"/></clipPath>
+        </defs>
+        <circle cx="200" cy="200" r="200" fill="#ffffff"/>
+        <circle cx="200" cy="200" r="189" fill="none" stroke="url(#igRing)" stroke-width="10"/>
+        <circle cx="200" cy="200" r="165" fill="#050605" stroke="#dcd083" stroke-width="4"/>
+        <circle cx="200" cy="200" r="159" fill="none" stroke="#53c859" stroke-width="4"/>
+        <text fill="#e9d288" font-family="system-ui, sans-serif" font-weight="800" font-size="22.5" letter-spacing="1.2">
+          <textPath href="#topArc" startOffset="50%" text-anchor="middle">PREMIUM &amp; THRIFT STORE ARUNACHAL</textPath>
+        </text>
+        <text fill="#e9d288" font-family="system-ui, sans-serif" font-weight="700" font-size="20" letter-spacing="4.2">
+          <textPath href="#botArc" startOffset="50%" text-anchor="middle">THRIFT &amp; STYLE</textPath>
+        </text>
+        <circle cx="200" cy="200" r="115" fill="#050605" stroke="#53c859" stroke-width="3"/>
+        <g clip-path="url(#artClip)">
+          <g stroke="#e0ad44" stroke-width="1.8" stroke-linecap="round">
+            <line x1="250" y1="108" x2="250" y2="116"/><line x1="250" y1="150" x2="250" y2="158"/>
+            <line x1="225" y1="133" x2="233" y2="133"/><line x1="267" y1="133" x2="275" y2="133"/>
+            <line x1="232" y1="115" x2="238" y2="121"/><line x1="262" y1="145" x2="268" y2="151"/>
+            <line x1="268" y1="115" x2="262" y2="121"/><line x1="238" y1="145" x2="232" y2="151"/>
+          </g>
+          <circle cx="250" cy="133" r="13.5" fill="url(#sunGrad)"/>
+          <polygon points="82,202 126,154 148,136 168,162 200,115 236,162 254,148 318,202" fill="#0b6c41"/>
+          <polygon points="148,136 168,162 152,196 112,200" fill="#179459"/>
+          <polygon points="200,115 224,166 202,196 176,168" fill="#1da363"/>
+          <polygon points="254,148 296,198 252,198 238,168" fill="#14864f"/>
+          <polygon points="148,136 135,164 126,154" fill="#064528"/>
+          <polygon points="200,115 186,152 174,148" fill="#064528"/>
+        </g>
+        <path d="M 140,185 L 200,164 L 260,185 L 260,262 Q 260,302 200,318 Q 140,302 140,262 Z" fill="none" stroke="#cf9d3f" stroke-width="3.2"/>
+        <path d="M 146,189 L 200,170 L 254,189 L 254,260 Q 254,295 200,310 Q 146,295 146,260 Z" fill="none" stroke="#cf9d3f" stroke-width="1.5"/>
+        <path d="M 178,184 Q 200,154 222,184 Q 208,218 200,234 Q 192,218 178,184 Z" fill="#085b36" stroke="#e2b453" stroke-width="2.2"/>
+        <path d="M 183,182 L 200,162 L 217,182 L 200,192 Z" fill="#e2b453"/>
+        <polygon points="200,204 202.5,210 209,210 203.8,214 205.8,220 200,216.2 194.2,220 196.2,214 191,210 197.5,210" fill="#e2b453"/>
+        <line x1="156" y1="215" x2="178" y2="215" stroke="#cf9d3f" stroke-width="2"/>
+        <line x1="222" y1="215" x2="244" y2="215" stroke="#cf9d3f" stroke-width="2"/>
+        <path d="M 160,282 Q 182,276 196,298 M 240,282 Q 218,276 204,298" fill="none" stroke="#cf9d3f" stroke-width="1.8" stroke-linecap="round"/>
+        <polygon points="116,252 132,230 268,230 284,252 268,274 132,274" fill="url(#goldBanner)" stroke="#9e6d1d" stroke-width="2"/>
+        <line x1="132" y1="238" x2="268" y2="238" stroke="#be8a2f" stroke-width="0.8" opacity="0.6"/>
+        <line x1="126" y1="265" x2="274" y2="265" stroke="#be8a2f" stroke-width="0.8" opacity="0.6"/>
+        <text x="200" y="259" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="22" letter-spacing="1.5" fill="#121210">VINTAGE</text>
+        <text x="132" y="256" text-anchor="middle" font-size="11" fill="#6b4810">★</text>
+        <text x="268" y="256" text-anchor="middle" font-size="11" fill="#6b4810">★</text>
+      </svg>
+    `;
+
+    const STORE_LOGO_URI = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(STORE_LOGO_SVG);
+    document.getElementById("favicon").href = STORE_LOGO_URI;
+
+    function setAllStoreLogos(src) {
+      document.querySelectorAll(".store-logo-img").forEach((img) => {
+        img.src = src;
+      });
+    }
+    setAllStoreLogos(STORE_LOGO_URI);
+
+    // Optional upgrade if local logo.png exists in same folder
+    const logoPreload = new Image();
+    logoPreload.onload = () => setAllStoreLogos("logo.png");
+    logoPreload.src = "logo.png";
+
+    /* =========================================================================
+       CLEAN EDITORIAL GARMENT ARTWORK GENERATOR (Zero broken placeholder images)
+       ========================================================================= */
+    function garmentArt(style, mainColor, accentColor, label, sublabel) {
+      const shapes = {
+        hoodie: `
+          <path d="M135,125 Q200,82 265,125 L252,165 Q200,152 148,165 Z" fill="${mainColor}" stroke="rgba(255,255,255,0.16)" stroke-width="2"/>
+          <path d="M122,135 L155,122 L245,122 L278,135 L335,235 L292,258 L266,202 L266,375 Q200,384 134,375 L134,202 L108,258 L65,235 Z" fill="${mainColor}" stroke="rgba(255,255,255,0.16)" stroke-width="2"/>
+          <path d="M158,288 L242,288 L250,342 L150,342 Z" fill="rgba(0,0,0,0.14)" stroke="rgba(255,255,255,0.1)" stroke-width="1.5"/>
+          <rect x="155" y="184" width="90" height="72" rx="10" fill="${accentColor}" opacity="0.9"/>
+          <path d="M168,236 Q200,202 232,236" fill="none" stroke="#111" stroke-width="6" stroke-linecap="round"/>
+        `,
+        bomber: `
+          <path d="M154,112 L246,112 L238,138 L162,138 Z" fill="${accentColor}"/>
+          <path d="M118,130 L158,118 L242,118 L282,130 L338,236 L294,258 L264,198 L264,370 L136,370 L136,198 L106,258 L62,236 Z" fill="${mainColor}" stroke="rgba(255,255,255,0.16)" stroke-width="2"/>
+          <line x1="200" y1="138" x2="200" y2="370" stroke="rgba(255,255,255,0.22)" stroke-width="3"/>
+          <rect x="136" y="352" width="128" height="18" fill="${accentColor}" opacity="0.92"/>
+          <circle cx="232" cy="186" r="18" fill="${accentColor}"/>
+          <rect x="154" y="176" width="32" height="16" rx="3" fill="${accentColor}" opacity="0.88"/>
+        `,
+        racing: `
+          <path d="M120,130 L160,115 L240,115 L280,130 L336,232 L294,256 L266,198 L266,372 L134,372 L134,198 L106,256 L64,232 Z" fill="${mainColor}" stroke="rgba(255,255,255,0.16)" stroke-width="2"/>
+          <rect x="134" y="210" width="132" height="32" fill="${accentColor}"/>
+          <rect x="134" y="242" width="132" height="10" fill="#f5f1e8"/>
+          <line x1="200" y1="120" x2="200" y2="372" stroke="rgba(0,0,0,0.45)" stroke-width="4"/>
+          <circle cx="232" cy="176" r="14" fill="#f5f1e8"/>
+          <text x="232" y="181" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="13" fill="#111">98</text>
+        `,
+        shirt: `
+          <path d="M125,134 L165,114 L200,138 L235,114 L275,134 L322,202 L278,224 L258,194 L258,370 L142,370 L142,194 L122,224 L78,202 Z" fill="${mainColor}" stroke="rgba(255,255,255,0.16)" stroke-width="2"/>
+          <polygon points="165,114 200,148 175,156" fill="${accentColor}" opacity="0.9"/>
+          <polygon points="235,114 200,148 225,156" fill="${accentColor}" opacity="0.9"/>
+          <circle cx="172" cy="212" r="18" fill="${accentColor}" opacity="0.65"/>
+          <circle cx="228" cy="268" r="24" fill="${accentColor}" opacity="0.55"/>
+          <rect x="164" y="302" width="38" height="38" rx="6" fill="${accentColor}" opacity="0.65"/>
+          <line x1="200" y1="148" x2="200" y2="370" stroke="rgba(0,0,0,0.28)" stroke-width="2"/>
+        `,
+        sweatshirt: `
+          <path d="M122,135 L162,118 Q200,136 238,118 L278,135 L335,235 L292,258 L266,202 L266,374 Q200,382 134,374 L134,202 L108,258 L65,235 Z" fill="${mainColor}" stroke="rgba(255,255,255,0.16)" stroke-width="2"/>
+          <path d="M160,118 Q200,142 240,118" fill="none" stroke="${accentColor}" stroke-width="7"/>
+          <rect x="150" y="198" width="100" height="34" rx="6" fill="${accentColor}" opacity="0.9"/>
+          <text x="200" y="220" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="14" letter-spacing="2" fill="#0b0c0c">ARCHIVE</text>
+        `,
+        track: `
+          <path d="M158,104 L242,104 L242,126 L158,126 Z" fill="${accentColor}"/>
+          <path d="M120,130 L158,118 L242,118 L280,130 L336,236 L292,258 L265,200 L265,372 L135,372 L135,200 L108,258 L64,236 Z" fill="${mainColor}" stroke="rgba(255,255,255,0.16)" stroke-width="2"/>
+          <line x1="120" y1="130" x2="78" y2="226" stroke="${accentColor}" stroke-width="11" stroke-dasharray="14 6"/>
+          <line x1="280" y1="130" x2="322" y2="226" stroke="${accentColor}" stroke-width="11" stroke-dasharray="14 6"/>
+          <line x1="200" y1="106" x2="200" y2="372" stroke="rgba(255,255,255,0.28)" stroke-width="3"/>
+        `
+      };
+
+      const svg = `
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+          <defs>
+            <radialGradient id="bgGlow" cx="50%" cy="42%" r="60%">
+              <stop offset="0%" stop-color="#252a26"/>
+              <stop offset="100%" stop-color="#0f1110"/>
+            </radialGradient>
+          </defs>
+          <rect width="400" height="500" fill="url(#bgGlow)"/>
+          <circle cx="200" cy="245" r="145" fill="rgba(226,177,76,0.04)" stroke="rgba(245,241,232,0.06)" stroke-width="1"/>
+          ${shapes[style] || shapes.hoodie}
+          <text x="200" y="434" text-anchor="middle" font-family="monospace" font-weight="700" font-size="13" letter-spacing="1.5" fill="#e2b14c">${label}</text>
+          <text x="200" y="456" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#9c978d">${sublabel}</text>
+        </svg>
+      `;
+      return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+    }
+
+    /* =========================================================================
+       CURATED THRIFT INVENTORY (Easily editable prices, sizes, conditions)
+       ========================================================================= */
+    const PRODUCTS = [
+      {
+        id: "good-brand-hoodie",
+        title: "\"Good Brand\" Oatmeal Wave Hoodie",
+        brand: "Good Brand",
+        styleTag: "Heavyweight Streetwear",
+        categories: ["Hoodies", "Available Now"],
+        size: "L (Relaxed Fit)",
+        price: 1199,
+        condition: "9.5/10 Mint Thrift",
+        measurements: "Chest: 46\" • Length: 27\"",
+        available: true,
+        localFile: "1000089997.jpg",
+        image: garmentArt("hoodie", "#e7dfd1", "#22a868", "GOOD BRAND • DROP 01", "Speckled Oatmeal Fleece"),
+        note: "Cream oatmeal speckled pullover hoodie featuring retro multicolor wave graphics and stacked chest lettering."
+      },
+      {
+        id: "tommy-varsity-bomber",
+        title: "Tommy Hilfiger Heritage Varsity Bomber",
+        brand: "Tommy Hilfiger",
+        styleTag: "Vintage Varsity",
+        categories: ["Bombers & Jackets", "Available Now"],
+        size: "XL",
+        price: 2199,
+        condition: "9/10 Vintage Condition",
+        measurements: "Chest: 48\" • Length: 28.5\"",
+        available: true,
+        localFile: "1000090001.jpg",
+        image: garmentArt("bomber", "#1c2d4d", "#d94848", "TOMMY HILFIGER • VARSITY", "Embroidered H & Eagle Patch"),
+        note: "Classic navy varsity bomber with striped ribbed collar, embroidered chest crest, and CHAMPS sleeve graphic."
+      },
+      {
+        id: "fast-fish-windbreaker",
+        title: "Fast Fish Olive Technical Windbreaker",
+        brand: "Fast Fish",
+        styleTag: "Tech Outerwear",
+        categories: ["Bombers & Jackets", "Track & Streetwear", "Available Now"],
+        size: "L (170/88A)",
+        price: 1299,
+        condition: "9/10 Crisp Shell",
+        measurements: "Chest: 44\" • Length: 27.5\"",
+        available: true,
+        localFile: "1000089999.jpg",
+        image: garmentArt("track", "#4a533c", "#e2b14c", "FAST FISH • UTILITY", "Hooded Lined Zip Jacket"),
+        note: "Olive green hooded zip-up windbreaker with matte black inner lining and technical chest pocket trim."
+      },
+      {
+        id: "apex-racing-bomber",
+        title: "Apex '98 Motorsport Racing Jacket",
+        brand: "Pitlane Archive",
+        styleTag: "Racing Bomber",
+        categories: ["Bombers & Jackets", "Available Now"],
+        size: "M / L (Boxy)",
+        price: 1899,
+        condition: "8.5/10 Vintage Fade",
+        measurements: "Chest: 45\" • Length: 26.5\"",
+        available: true,
+        image: garmentArt("racing", "#1f2023", "#d6453a", "MOTORSPORT 98 • BOMBER", "Padded Pitlane Silhouette"),
+        note: "Padded vintage motorsport bomber with contrast racing stripe, chest number badge, and heavy-duty snap placket."
+      },
+      {
+        id: "kyoto-patterned-shirt",
+        title: "Kyoto Abstract Patterned Camp Shirt",
+        brand: "Resort Archive",
+        styleTag: "Patterned Shirt",
+        categories: ["Track & Streetwear", "Available Now"],
+        size: "M",
+        price: 749,
+        condition: "9/10 Clean Thrift",
+        measurements: "Chest: 42\" • Length: 27\"",
+        available: true,
+        image: garmentArt("shirt", "#2a3531", "#e2b14c", "KYOTO • CAMP COLLAR", "Breathable Viscose Blend"),
+        note: "Relaxed open-collar patterned shirt with geometric retro motifs—ideal for layering over tees or summer fits."
+      },
+      {
+        id: "champion-ash-sweatshirt",
+        title: "Champion Reverse Weave Ash Sweatshirt",
+        brand: "Champion",
+        styleTag: "Vintage Crewneck",
+        categories: ["Hoodies", "Available Now"],
+        size: "L",
+        price: 999,
+        condition: "9/10 Soft Wash",
+        measurements: "Chest: 46\" • Length: 27.5\"",
+        available: true,
+        image: garmentArt("sweatshirt", "#8d8f8b", "#e2b14c", "REVERSE WEAVE • CREW", "420GSM Heavyweight Fleece"),
+        note: "Thick ribbed-gusset crewneck sweatshirt with classic athletic drape and warm brushed fleece interior."
+      },
+      {
+        id: "kappa-track-jacket",
+        title: "Kappa Banda Side-Tape Track Jacket",
+        brand: "Kappa",
+        styleTag: "Retro Trackwear",
+        categories: ["Track & Streetwear", "Bombers & Jackets", "Available Now"],
+        size: "M (Regular)",
+        price: 1399,
+        condition: "9/10 Crisp Zip",
+        measurements: "Chest: 43\" • Length: 26\"",
+        available: true,
+        image: garmentArt("track", "#181a20", "#f5f1e8", "KAPPA • BANDA TRACK", "Mock-Neck Zip Track Top"),
+        note: "90s-inspired zip-up track jacket featuring bold contrast sleeve taping, high funnel collar, and twin welt pockets."
+      },
+      {
+        id: "charcoal-sunfade-hoodie",
+        title: "Sun-Faded Charcoal Boxy Hoodie",
+        brand: "Street Archive",
+        styleTag: "Washed Fleece",
+        categories: ["Hoodies"],
+        size: "XL",
+        price: 1099,
+        condition: "Claimed / Sold Out",
+        measurements: "Chest: 49\" • Length: 28\"",
+        available: false,
+        image: garmentArt("hoodie", "#343536", "#b5b0a4", "ARCHIVE • CLAIMED", "Join WhatsApp for Restocks"),
+        note: "Heavy drop-shoulder boxy hoodie with natural sun-washed charcoal patina. Recently claimed by a buyer."
+      }
+    ];
+
+    // If user keeps their 3 JPG files in the same folder, upgrade those 3 items automatically
+    PRODUCTS.forEach((item) => {
+      if (item.localFile) {
+        const probe = new Image();
+        probe.onload = () => {
+          item.image = item.localFile;
+          renderCatalog();
+        };
+        probe.src = item.localFile;
+      }
+    });
+
+    /* =========================================================================
+       STATE & RENDERING
+       ========================================================================= */
+    let activeCategory = "All Drops";
+    let searchTerm = "";
+    let sortMode = "featured";
+
+    const formatINR = (val) => "₹" + Number(val).toLocaleString("en-IN");
+
+    function buildWhatsAppMsg(item) {
+      return `Hi ${STORE_CONFIG.name} (${STORE_CONFIG.handle})! I'd like to claim:\n\n• Item: ${item.title}\n• Brand: ${item.brand}\n• Size: ${item.size}\n• Price: ${formatINR(item.price)}\n\nPlease confirm availability & payment details.`;
+    }
+
+    function buildWhatsAppLink(item) {
+      const text = encodeURIComponent(buildWhatsAppMsg(item));
+      if (STORE_CONFIG.whatsappNumber && !STORE_CONFIG.whatsappNumber.includes("X")) {
+        return `https://wa.me/${STORE_CONFIG.whatsappNumber}?text=${text}`;
+      }
+      return `https://api.whatsapp.com/send?text=${text}`;
+    }
+
+    function updateCategoryCounts() {
+      document.getElementById("cnt-all").textContent = PRODUCTS.length;
+      document.getElementById("cnt-hoodies").textContent = PRODUCTS.filter((p) => p.categories.includes("Hoodies")).length;
+      document.getElementById("cnt-bombers").textContent = PRODUCTS.filter((p) => p.categories.includes("Bombers & Jackets")).length;
+      document.getElementById("cnt-track").textContent = PRODUCTS.filter((p) => p.categories.includes("Track & Streetwear")).length;
+      document.getElementById("cnt-available").textContent = PRODUCTS.filter((p) => p.available).length;
+    }
+
+    function getFilteredProducts() {
+      let list = PRODUCTS.filter((p) => {
+        const matchesCategory =
+          activeCategory === "All Drops"
+            ? true
+            : activeCategory === "Available Now"
+              ? p.available
+              : p.categories.includes(activeCategory);
+
+        const q = searchTerm.trim().toLowerCase();
+        const matchesQuery =
+          !q ||
+          p.title.toLowerCase().includes(q) ||
+          p.brand.toLowerCase().includes(q) ||
+          p.styleTag.toLowerCase().includes(q) ||
+          p.size.toLowerCase().includes(q);
+
+        return matchesCategory && matchesQuery;
+      });
+
+      if (sortMode === "price-asc") {
+        list = [...list].sort((a, b) => a.price - b.price);
+      } else if (sortMode === "price-desc") {
+        list = [...list].sort((a, b) => b.price - a.price);
+      }
+
+      return list;
+    }
+
+    function renderCatalog() {
+      const grid = document.getElementById("productGrid");
+      const summary = document.getElementById("resultSummary");
+      const items = getFilteredProducts();
+
+      summary.textContent = `Showing ${items.length} ${items.length === 1 ? "piece" : "pieces"}`;
+
+      if (!items.length) {
+        grid.innerHTML = `
+          <div style="grid-column:1/-1; background:var(--bg-card); border:1px solid var(--border); border-radius:var(--radius-lg); padding:32px; text-align:center;">
+            <p style="font-size:1rem; font-weight:700; margin-bottom:6px;">No matching thrift drops found</p>
+            <p style="font-size:0.88rem; color:var(--ink-secondary); margin-bottom:16px;">Try clearing your search or switching to All Drops.</p>
+            <button type="button" class="btn btn-outline btn-sm" onclick="resetFilters()">Reset Filters</button>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = items
+        .map(
+          (item) => `
+          <article class="product-card ${item.available ? "" : "is-sold"}">
+            <button
+              type="button"
+              class="card-media"
+              onclick="openQuickView('${item.id}')"
+              aria-label="Quick view ${item.title}"
+            >
+              <img src="${item.image}" alt="${item.title}" loading="lazy" />
+              <div class="card-top-badges">
+                <span class="status-badge ${item.available ? "available" : "sold"}">
+                  ${item.available ? '<span class="live-dot"></span> Available' : "● Sold Out"}
+                </span>
+                <span class="drop-tag">1-of-1 Piece</span>
+              </div>
+              <span class="quick-view-chip">Quick View ↗</span>
+            </button>
+
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="brand-tag">${item.brand} • ${item.styleTag}</span>
+                <span class="size-pill">${item.size}</span>
+              </div>
+
+              <h3 class="card-title">${item.title}</h3>
+              <p class="card-note">${item.note}</p>
+
+              <div class="card-price-bar">
+                <span class="price-inr">${formatINR(item.price)}</span>
+                <span class="condition-note">${item.available ? "★ " + item.condition : item.condition}</span>
+              </div>
+
+              <div class="card-actions">
+                ${
+                  item.available
+                    ? `<a href="${buildWhatsAppLink(item)}" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">Claim / Order via WhatsApp</a>`
+                    : `<a href="${STORE_CONFIG.whatsappGroup}" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Sold — Join Drop Alerts</a>`
+                }
+                <button type="button" class="btn btn-outline btn-sm" onclick="openQuickView('${item.id}')">
+                  Details
+                </button>
+              </div>
+            </div>
+          </article>
+        `
+        )
+        .join("");
+    }
+
+    function resetFilters() {
+      activeCategory = "All Drops";
+      searchTerm = "";
+      sortMode = "featured";
+      document.getElementById("searchInput").value = "";
+      document.getElementById("sortSelect").value = "featured";
+      document.querySelectorAll(".filter-pill").forEach((b) => {
+        const active = b.dataset.category === "All Drops";
+        b.classList.toggle("active", active);
+        b.setAttribute("aria-pressed", String(active));
+      });
+      renderCatalog();
+    }
+
+    /* =========================================================================
+       QUICK-VIEW MODAL
+       ========================================================================= */
+    const qvModal = document.getElementById("quickViewModal");
+    const qvBody = document.getElementById("qvBody");
+    const qvCloseBtn = document.getElementById("qvCloseBtn");
+
+    function openQuickView(id) {
+      const item = PRODUCTS.find((p) => p.id === id);
+      if (!item) return;
+
+      qvBody.innerHTML = `
+        <div class="modal-img-wrap">
+          <img src="${item.image}" alt="${item.title}" />
+        </div>
+        <div class="modal-info">
+          <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center;">
+            <span class="status-badge ${item.available ? "available" : "sold"}">
+              ${item.available ? '<span class="live-dot"></span> Available Now' : "● Sold Out"}
+            </span>
+            <span class="drop-tag">1-of-1 Drop</span>
+          </div>
+
+          <div>
+            <div class="brand-tag" style="font-size:0.78rem; margin-bottom:4px;">${item.brand} • ${item.styleTag}</div>
+            <h2 id="qvTitle" class="display" style="font-size:1.48rem; line-height:1.15;">${item.title}</h2>
+          </div>
+
+          <div class="price-inr" style="font-size:1.85rem; color:var(--gold);">${formatINR(item.price)}</div>
+
+          <p style="font-size:0.92rem; color:var(--ink-secondary);">${item.note}</p>
+
+          <div class="spec-grid">
+            <div class="spec-cell">
+              <div class="spec-k">Tag Size</div>
+              <div class="spec-v mono">${item.size}</div>
+            </div>
+            <div class="spec-cell">
+              <div class="spec-k">Thrift Condition</div>
+              <div class="spec-v" style="color:${item.available ? "#7ee3af" : "#ff9c9c"};">${item.condition}</div>
+            </div>
+            <div class="spec-cell" style="grid-column:1/-1;">
+              <div class="spec-k">Flat Measurements</div>
+              <div class="spec-v mono" style="font-size:0.82rem;">${item.measurements}</div>
+            </div>
+          </div>
+
+          <div style="font-size:0.78rem; color:var(--ink-secondary); background:var(--bg-card); padding:10px 12px; border-radius:10px; border:1px solid var(--border);">
+            🇮🇳 <strong>Pan-India Shipping:</strong> Prepaid Only (UPI, Cards, Net Banking) • <strong>Pasighat:</strong> COD Available
+          </div>
+
+          <div style="display:grid; gap:10px; margin-top:4px;">
+            ${
+              item.available
+                ? `<a href="${buildWhatsAppLink(item)}" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">Claim / Order via WhatsApp (${formatINR(item.price)})</a>
+                   <button type="button" class="btn btn-outline" onclick="copyOrder('${item.id}')">Copy Order Message for Instagram DM</button>`
+                : `<a href="${STORE_CONFIG.whatsappGroup}" target="_blank" rel="noopener noreferrer" class="btn btn-gold">Piece Sold — Join WhatsApp for Next Drop</a>`
+            }
+          </div>
+        </div>
+      `;
+
+      qvModal.classList.add("open");
+      document.body.style.overflow = "hidden";
+      qvCloseBtn.focus();
+    }
+
+    function closeQuickView() {
+      qvModal.classList.remove("open");
+      document.body.style.overflow = "";
+    }
+
+    function copyOrder(id) {
+      const item = PRODUCTS.find((p) => p.id === id);
+      if (!item) return;
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(buildWhatsAppMsg(item)).then(() => showToast("Order message copied for DM!"));
+      } else {
+        showToast("Ready to message on Instagram!");
+      }
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.classList.add("show");
+      setTimeout(() => t.classList.remove("show"), 2200);
+    }
+
+    /* =========================================================================
+       EVENTS & INIT
+       ========================================================================= */
+    document.querySelectorAll(".filter-pill").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-pill").forEach((b) => {
+          b.classList.remove("active");
+          b.setAttribute("aria-pressed", "false");
+        });
+        btn.classList.add("active");
+        btn.setAttribute("aria-pressed", "true");
+        activeCategory = btn.dataset.category;
+        renderCatalog();
+      });
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      searchTerm = e.target.value;
+      renderCatalog();
+    });
+
+    document.getElementById("sortSelect").addEventListener("change", (e) => {
+      sortMode = e.target.value;
+      renderCatalog();
+    });
+
+    document.querySelectorAll(".faq-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const item = btn.closest(".faq-item");
+        const open = item.getAttribute("data-open") === "true";
+        item.setAttribute("data-open", String(!open));
+        btn.setAttribute("aria-expanded", String(!open));
+      });
+    });
+
+    qvCloseBtn.addEventListener("click", closeQuickView);
+    qvModal.addEventListener("click", (e) => {
+      if (e.target === qvModal) closeQuickView();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && qvModal.classList.contains("open")) closeQuickView();
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+    updateCategoryCounts();
+    renderCatalog();
+  </script>
+</body>
+</html>
